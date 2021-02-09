@@ -7,9 +7,9 @@
 - ```dataContext```允许用户注入将要在规则代码中使用的API
 - 举例:
 ```go
-	dataContext := context.NewDataContext()
-	//用户注入需要在规则代码中使用的API
-	dataContext.Add("println",fmt.Println)
+dataContext := context.NewDataContext()
+//用户注入需要在规则代码中使用的API
+dataContext.Add("println",fmt.Println)
 ```
 
 
@@ -25,12 +25,12 @@ println("hello world, gengine!")
 end
 `
 
-	dataContext := context.NewDataContext()
-	//用户注入需要在规则代码中使用的API
-	dataContext.Add("println",fmt.Println)
-	
-	ruleBuilder := builder.NewRuleBuilder(dataContext)
-	err := ruleBuilder.BuildRuleFromString(rule)
+dataContext := context.NewDataContext()
+//用户注入需要在规则代码中使用的API
+dataContext.Add("println",fmt.Println)
+
+ruleBuilder := builder.NewRuleBuilder(dataContext)
+err := ruleBuilder.BuildRuleFromString(rule)
 ```
 
 
@@ -46,12 +46,12 @@ println("hello world, gengine!")
 end
 `
 
-	dataContext := context.NewDataContext()
-	//用户注入需要在规则代码中使用的API
-	dataContext.Add("println",fmt.Println)
+dataContext := context.NewDataContext()
+//用户注入需要在规则代码中使用的API
+dataContext.Add("println",fmt.Println)
 	
-	ruleBuilder := builder.NewRuleBuilder(dataContext)
-	err := ruleBuilder.BuildRuleFromString(rule)
+ruleBuilder := builder.NewRuleBuilder(dataContext)
+err := ruleBuilder.BuildRuleFromString(rule)
 	
 	eng := engine.NewGengine()
 	err := eng.Execute(ruleBuilder, true)
@@ -64,10 +64,4 @@ end
 ### internal
 - internal文件夹中的代码是gengine的核心,用户可以不必关心其实现
 
-
-
   
-  
-  
-
-
