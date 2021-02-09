@@ -53,8 +53,8 @@ dataContext.Add("println",fmt.Println)
 ruleBuilder := builder.NewRuleBuilder(dataContext)
 err := ruleBuilder.BuildRuleFromString(rule)
 	
-	eng := engine.NewGengine()
-	err := eng.Execute(ruleBuilder, true)
+eng := engine.NewGengine()
+err := eng.Execute(ruleBuilder, true)
 ```
 
 ### GenginePool
