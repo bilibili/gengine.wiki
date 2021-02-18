@@ -30,6 +30,8 @@ module your_module_name
 require github.com/bilibili/gengine v1.5.1
 ```
 
+最新tag: https://github.com/bilibili/gengine/tags
+
 ### 联系
 - 在github上提issue
 - 或者加入QQ交流群1132683357
