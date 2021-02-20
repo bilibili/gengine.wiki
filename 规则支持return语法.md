@@ -106,7 +106,7 @@ func Test_return_complex_if_return_int64(t *testing.T)  {
 
 ## gengine pool对应的支持
 - gengine pool中的执行规则的方法,有两个返回值,一个是标识规则是否执行出错的error对象,另一个是收集本次规则集执行之后,每个规则的返回值结果的对象```map[string]interface{}```,如果用户不想关注此返回值,忽略就行.
-- 具体测试如下,测试代码位置：https://github.com/rencalo770/gengine/blob/master/test/pool_return_statements_test.go
+- 具体测试如下,测试代码位置：https://github.com/bilibili/gengine/blob/main/test/pool_return_statements_test.go
 
 ```go
 import (
