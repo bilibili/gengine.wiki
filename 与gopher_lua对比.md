@@ -7,7 +7,7 @@
 - 为了对比gopher-lua和gengine的性能,我们使用完全相同的功能对两个框架进行测试
 - 具体的测试功能为"求斐波拉契数列第n项的值" 
 - 当前最优秀的 gopher-lua github地址 https://github.com/yuin/gopher-lua (知乎贴:https://zhuanlan.zhihu.com/p/33471484)
-- gengine    github地址 https://github.com/rencalo770/gengine
+- gengine    github地址 https://github.com/bilibili/gengine
 
 ### 使用的机器配置
 - 系统 macOS  
