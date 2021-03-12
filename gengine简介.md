@@ -28,7 +28,7 @@ gengine相比于java领域的著名规则引擎drools的优势如下:
 ```
 module your_module_name
 
-require github.com/bilibili/gengine v1.5.1
+require github.com/bilibili/gengine v1.5.3
 ```
 
 最新tag: https://github.com/bilibili/gengine/tags
