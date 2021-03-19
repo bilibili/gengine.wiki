@@ -1,6 +1,6 @@
 # 目录
 ### [gengine简介](gengine简介)	 
-### [Quick Start](示例)	
+### [快速开始](示例)	
 ### [核心API](核心API)	
 ### [与gopher_lua对比](与gopher_lua对比)	
 ### [语法](语法)
