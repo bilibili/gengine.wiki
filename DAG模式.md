@@ -25,7 +25,7 @@
 
 - gengine.go 中```func (g *Gengine) ExecuteDAGModel(rb *builder.RuleBuilder, dag [][]string) error```
 - gengine_pool.go 中```func (gp *GenginePool) ExecuteDAGModel(dag [][]string, data map[string]interface{}) (error, map[string]interface{})  ```
-- 测试: 
+- 测试: https://github.com/bilibili/gengine/blob/main/test/dag_test.go
 
 
 
