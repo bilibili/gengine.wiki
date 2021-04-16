@@ -15,7 +15,7 @@
 如果直接让用户直接构建以上两种DAG存储结构来执行规则,显然有点复杂.因此,为了用户可以更简单的构建自己的规则DAG，我们在图的邻接矩阵上了做了一点小改进:将有向无环图抽象成"图层","图层"按列排布,从左至右,层内规则并发执行,层间规则顺序执行.
 
 如下一张图有向无环图
-![](https://github.com/rencalo770/pic/blob/main/cengji.png)
+![](https://upload-images.jianshu.io/upload_images/24932698-54d0b15d12e5b33b.png?imageMogr2/auto-orient/strip|imageView2/2/w/724/format/webp)
 
 用户仅需将同一层级的规则名放置于同一个切片中,然后将这些切片作为元素,依次从左至右,顺序放置于一个切片中,构成了一个基于规则名称的二维切片，然后调用gengine的相关API，gengine即可基于用户构建的DAG图来执行规则. 
 如上图中所示，规则引擎会先并发执行["rule1","rule2","rule3"],然后再并发执行["rule4","rule5","rule6","rule7"],然后再执行["rule8"],最后再并发执行["rule9","rule10","rule11"].
