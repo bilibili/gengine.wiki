@@ -32,7 +32,3 @@ require github.com/bilibili/gengine v1.5.3
 ```
 
 最新tag: https://github.com/bilibili/gengine/tags
-
-### 联系
-- 在github上提issue
-- 或者加入QQ交流群1132683357(群内有官方微信交流群二维码)
